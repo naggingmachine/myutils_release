@@ -1,13 +1,13 @@
 {
-  "tag_name": "v3.5.0",
-  "name": "MyUtils 3.5.0",
-  "html_url": "https://github.com/naggingmachine/myutils_release/releases/tag/v3.5.0",
-  "published_at": "2026-11-02T11:15:34Z",
+  "tag_name": "v3.6.0",
+  "name": "MyUtils 3.6.0",
+  "html_url": "https://github.com/naggingmachine/myutils_release/releases/tag/v3.6.0",
+  "published_at": "2026-12-22T02:15:39Z",
   "assets": [
     {
-      "name": "MyUtil-3.5.0.dmg",
-      "size": 15983815,
-      "browser_download_url": "https://github.com/naggingmachine/myutils_release/releases/download/v3.5.0/MyUtil-3.5.0.dmg"
+      "name": "MyUtil-3.6.0.dmg",
+      "size": 10055930,
+      "browser_download_url": "https://github.com/naggingmachine/myutils_release/releases/download/v3.6.0/MyUtil-3.6.0.dmg"
     }
   ]
 }
